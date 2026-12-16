@@ -13,6 +13,7 @@ hibiki_04_momiji_sm.jpg
 hibiki_05_ume_sm.jpg
 hibiki_06_sakura_sm.jpg
 hibiki_07_bikes_sm.jpg
+hibiki_08_nearby_banryutei_rock_garden_cr_sm.jpg
 hinoki_01_living_lounge_sm.jpg
 hinoki_02_workspace_nook_sm.jpg
 hinoki_03_kitchen_dining_sm.jpg
@@ -20,4 +21,5 @@ hinoki_04_bedroom_master_sm.jpg
 hinoki_05_bedroom_tatami_sm.jpg
 hinoki_06_soaking_tub_sm.jpg
 hinoki_07_exterior_machiya_sm.jpg
+hinoki_08_nearby_kofuku-j_pagoda_street_sm.jpg
 shared_wifi_speedtest_sm.jpg
